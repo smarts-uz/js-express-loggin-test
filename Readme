@@ -1,0 +1,9 @@
+npm install --save rollbar express
+node server.js
+| URL                                                        | Tavsif                                                |
+| ---------------------------------------------------------- | ----------------------------------------------------- |
+| [http://localhost:6943/](http://localhost:6943/)           | Oddiy log                                             |
+| [http://localhost:6943/info](http://localhost:6943/info)   | `info` log                                            |
+| [http://localhost:6943/warn](http://localhost:6943/warn)   | `warning` log                                         |
+| [http://localhost:6943/error](http://localhost:6943/error) | Try/catch xato                                        |
+| [http://localhost:6943/crash](http://localhost:6943/crash) | Ataylab `throw` bilan xato (Rollbar avtomatik tutadi) |
